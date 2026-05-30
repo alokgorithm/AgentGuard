@@ -1,0 +1,74 @@
+agentguard/
+├── LICENSE
+├── PITCH_DECK.md
+├── PROJECT_TREE.txt
+├── README.md
+├── X_SUBMISSION_THREAD.md
+├── architecture.png
+├── backend
+│   ├── __init__.py
+│   ├── app
+│   │   ├── __init__.py
+│   │   ├── config.py
+│   │   ├── database.py
+│   │   ├── detectors
+│   │   │   ├── __init__.py
+│   │   │   ├── mev_detector.py
+│   │   │   ├── oracle_detector.py
+│   │   │   ├── sybil_detector.py
+│   │   │   └── wash_trading.py
+│   │   ├── main.py
+│   │   ├── models.py
+│   │   ├── routers
+│   │   │   ├── __init__.py
+│   │   │   ├── agents.py
+│   │   │   ├── detections.py
+│   │   │   ├── incidents.py
+│   │   │   └── leaderboard.py
+│   │   └── services
+│   │       ├── __init__.py
+│   │       ├── detection_engine.py
+│   │       ├── llm_reporter.py
+│   │       └── onchain_writeback.py
+│   ├── requirements.txt
+│   └── seed_demo.py
+├── bots
+│   ├── __init__.py
+│   ├── discord_bot.py
+│   └── telegram_bot.py
+├── contracts
+│   ├── foundry.toml
+│   ├── script
+│   │   └── Deploy.s.sol
+│   ├── src
+│   │   ├── AgentGuardRegistry.sol
+│   │   ├── AgentGuardTrustScore.sol
+│   │   ├── interfaces
+│   │   │   ├── IERC8004IdentityRegistry.sol
+│   │   │   └── IERC8004ReputationRegistry.sol
+│   │   └── libraries
+│   │       └── TrustScoreMath.sol
+│   └── test
+│       └── AgentGuard.t.sol
+├── frontend
+│   ├── next.config.js
+│   ├── package.json
+│   ├── public
+│   ├── src
+│   │   ├── app
+│   │   │   ├── agents
+│   │   │   │   ├── [id]
+│   │   │   │   │   └── page.tsx
+│   │   │   │   └── page.tsx
+│   │   │   ├── globals.css
+│   │   │   ├── layout.tsx
+│   │   │   ├── leaderboard
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── components
+│   │   └── lib
+│   ├── tailwind.config.ts
+│   └── tsconfig.json
+└── mcp
+    ├── __init__.py
+    └── server.py
